@@ -6,3 +6,4 @@ Welcome to the gensokyodaisu wiki!
 
 foo 
 bar
+[[hoge|fuga]]
